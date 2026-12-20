@@ -1,5 +1,5 @@
 context:
-  version: "0.13.0"
+  version: "0.13.1"
 
 package:
   name: merman-cli
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/Latias94/merman/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 2eea75e3ac54577a36a07a019c11e2cdf0d7ab4a5acc47714a76bf91321a1df2
+  sha256: 1d757307a6e99aa4dd66110def278406dfd79c16c06fdfe36d0c2e440b664ec7
 
 build:
   number: 0
